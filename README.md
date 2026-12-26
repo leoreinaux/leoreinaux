@@ -5,7 +5,7 @@ Co-founder and CEO of [Even3](https://www.even3.com.br), an event management pla
 ### Now
 
 - **Writing:** long-form articles in Portuguese about technology, health and self-development, at [leoreinaux.org](https://leoreinaux.org). I also publish free [tutorials](https://leoreinaux.org/tutoriais), open to everyone. The site's [code](https://github.com/leoreinaux/leoreinaux.org) is open source.
-- **AI agents:** I use [Tucano](https://github.com/eduwxyz/tucano) for everyday work. In November 2026, I reported [security issues](https://github.com/eduwxyz/tucano/security/advisories/GHSA-gprv-8xfq-w6xf) rated high severity and contributed [eight commits](https://github.com/eduwxyz/tucano/commits?author=leoreinaux) to fix them.
+- **AI agents:** I use [Tucano](https://github.com/eduwxyz/tucano) for everyday work. In November 2026, I reported [five security issues](https://github.com/eduwxyz/tucano/security/advisories/GHSA-gprv-8xfq-w6xf), one of them high severity, and contributed [eight commits](https://github.com/eduwxyz/tucano/commits?author=leoreinaux) with security fixes.
 - **Omarchy themes:** [Brasil](https://github.com/leoreinaux/omarchy-brasil-theme), [Recife](https://github.com/leoreinaux/omarchy-recife-theme), [Manguebeat](https://github.com/leoreinaux/omarchy-manguebeat-theme), [Ayrton Senna](https://github.com/leoreinaux/omarchy-ayrton-senna-theme) and [more](https://themes.omarchy.org/artists/leoreinaux).
 
 ### Open source, 2017–2019
